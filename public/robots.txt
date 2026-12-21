@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /images/
+Allow: /assets/
+Disallow: /api/
+
+Sitemap: https://yourdomain.com/sitemap.xml

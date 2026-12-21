@@ -1,0 +1,558 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Catalogue — PERFECT TOOLS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3eddbd444cd75cf7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C8102E',
+        'brand-black': '#131315',
+        'brand-white': '#FFFFFF',
+        'neutral-10': '#1B1B1D',
+        'neutral-20': '#303032',
+        'neutral-40': '#5F5E60',
+        'neutral-70': '#ADAAAD',
+        'neutral-80': '#C8C6C8',
+        'neutral-90': '#E5E1E4',
+        'neutral-95': '#F3F0F2',
+        'light-primary': '#9E001F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C8102E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#1B1B1D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAE7EA',
+        'light-on-secondary-container': '#1B1B1D',
+        'light-tertiary': '#005468',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF8FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DCD9DC',
+        'light-surface-container-low': '#F6F3F5',
+        'light-surface-container': '#F0EDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E5E1E4',
+        'light-on-surface': '#1B1B1D',
+        'light-on-surface-variant': '#474649',
+        'light-outline': '#787679',
+        'light-outline-variant': '#E5E1E4',
+        'light-inverse-surface': '#131315',
+        'light-inverse-on-surface': '#F3F0F2',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680011',
+        'dark-primary-container': '#C8102E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#E5E1E4',
+        'dark-on-secondary': '#1B1B1D',
+        'dark-secondary-container': '#2A2A2C',
+        'dark-on-secondary-container': '#E5E1E4',
+        'dark-tertiary': '#82D1ED',
+        'dark-on-tertiary': '#003543',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131315',
+        'dark-on-background': '#E5E1E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#201F21',
+        'dark-surface-container-high': '#2A2A2C',
+        'dark-surface-container-highest': '#353437',
+        'dark-on-surface': '#E5E1E4',
+        'dark-on-surface-variant': '#ADAAAD',
+        'dark-outline': '#787679',
+        'dark-outline-variant': '#303032',
+        'dark-inverse-surface': '#F3F0F2',
+        'dark-inverse-on-surface': '#1B1B1D',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Shared Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-brand-black text-brand-white border-b border-neutral-20">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-20 flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg">
+      <a href="../home/Homepage.html" class="flex items-center gap-gutter-sm min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red rounded-sm">
+        <span class="w-2.5 h-7 bg-brand-red inline-block rounded-sm shrink-0" aria-hidden="true"></span>
+        <span class="flex flex-col min-w-0">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-white tracking-tight leading-none truncate">PERFECT TOOLS</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-neutral-70 uppercase leading-none mt-1 truncate">Power. Precision. Performance.</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/Homepage.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Home</a>
+        <a href="../catalogue/ProductsCatalogue.html" class="font-label text-label-lg text-brand-white border-b-2 border-brand-red py-1">Products</a>
+        <a href="../home/Homepage.html#categories" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Categories</a>
+        <a href="../brands/Brands.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Brands</a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">About Us</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Contact Us</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../catalogue/ProductsCatalogue.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 rounded border border-neutral-20 bg-neutral-10 text-brand-white hover:border-brand-red transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </a>
+        <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Enquire Now</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-neutral-20 bg-neutral-10 text-brand-white hover:border-brand-red">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-neutral-20 bg-neutral-10 px-gutter-lg py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile Navigation">
+        <a href="../home/Homepage.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Home</a>
+        <a href="../catalogue/ProductsCatalogue.html" class="font-label text-label-lg text-brand-white py-2">Products</a>
+        <a href="../home/Homepage.html#categories" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Categories</a>
+        <a href="../brands/Brands.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Brands</a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">About Us</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Contact Us</a>
+        <a href="../contact/Contact.html" class="mt-2 inline-flex items-center justify-center px-gutter-lg py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Catalogue Header & Search -->
+    <section class="bg-light-surface border-b border-light-outline-variant py-10">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+        <div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase mb-gutter-xs">Industrial Equipment</p>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Products Catalogue</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">
+            Search by product name or model number, or filter by equipment category and brand.
+          </p>
+        </div>
+
+        <div class="w-full lg:w-96">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Search products</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant pointer-events-none">search</span>
+              <input id="catalogue-search" type="search" placeholder="Search name or model (e.g. PT-DRL)" class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters + Product Grid -->
+    <section class="py-10">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Sidebar Filters -->
+        <aside class="lg:col-span-3 bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface uppercase">Filters</h2>
+            <button id="reset-filters" type="button" class="font-label text-label-md text-light-primary hover:underline">Reset All</button>
+          </div>
+
+          <!-- Category Filter -->
+          <fieldset class="flex flex-col gap-gutter-sm">
+            <legend data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase mb-gutter-xs">Category</legend>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="category" value="all" checked class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">All Categories</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="category" value="drilling" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">Drilling Machines</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="category" value="grinding" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">Angle Grinders</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="category" value="hammers" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">Rotary Hammers</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="category" value="cutting" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">Cutting Tools</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="category" value="welding" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">Welding Machines</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="category" value="accessories" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">Accessories</span>
+            </label>
+          </fieldset>
+
+          <!-- Brand Filter -->
+          <fieldset class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+            <legend data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase mb-gutter-xs">Brand</legend>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="brand" value="all" checked class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">All Brands</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="brand" value="KRONOS" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">KRONOS</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="brand" value="FORGEWORK" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">FORGEWORK</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="brand" value="VOLTARC" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">VOLTARC</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="radio" name="brand" value="TITANBLADE" class="text-light-primary focus:ring-light-primary border-light-outline">
+              <span class="font-body text-body-sm text-light-on-surface">TITANBLADE</span>
+            </label>
+          </fieldset>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between bg-light-surface border border-light-outline-variant rounded px-gutter-lg py-3">
+            <span id="results-count" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Showing 6 products</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Industrial Catalogue</span>
+          </div>
+
+          <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Card 1 -->
+            <article data-product data-category="drilling" data-brand="KRONOS" data-search="industrial impact drill pt-drl-850x kronos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant hover:border-light-secondary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+              <div class="bg-brand-black aspect-[4/3] w-full overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKHLCt3UKqOi-d4HAwcaRc1CCrw9TPGPD3pzia7D4MKyjkE5Md0baqWbN4Rb0IboXgPsENz0dPSyHn6EUAMFs8LpUCc_bsMUuJ5jiJZl01Kd8kosvTAWZduwyIkSP-XI8ZXEp4T06ZhIUlC4UGxfMeDCkf-9brWD4HCL5gc20gNoeVZwlIECtYx_VCaUvS9m9CbZu158X71noNM0AytwAZj2KRXvVmPrlK5IMAABye8wJACZMUlltY_sZbnHmh" alt="Industrial Impact Drill PT-DRL-850X" class="w-full h-full object-cover" data-stitch-original-src="afc896aa77a3115d===../../images/cat_drilling_machine.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">PT-DRL-850X</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">KRONOS</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Industrial Impact Drill</h3>
+                </header>
+                <footer class="pt-gutter-md mt-auto grid grid-cols-2 gap-gutter-sm border-t border-light-outline-variant">
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">View Details</span>
+                  </a>
+                  <a href="../contact/Contact.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Enquire Now</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-product data-category="grinding" data-brand="FORGEWORK" data-search="pro angle grinder pt-ag-125pro forgework" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant hover:border-light-secondary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+              <div class="bg-brand-black aspect-[4/3] w-full overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrACJyB78oqcvs2ClIKSeyoT4gcNm7hbFQllre83pRxjeYzWprz66s0Mi6p8TWK7E3LAed6ASlJ-rRLa0Td6grccu9L1SXiSaa8lglc4sKrp4czxQywF_sJjDMtLlbxyozEX9Aoco7hyYgJrRnyg-iPsAL2mOvBoIt6KX63dHHx_BIx8jKlGu1S2CZgaafP1vNc3SeCJPbVSR_C_-ePHIJsV9-caC20-HnEbD5bPiDhDrMuzNmgrzDGW4FI" alt="Pro Angle Grinder PT-AG-125PRO" class="w-full h-full object-cover" data-stitch-original-src="9e37dc7ba4d6146a===../../images/cat_angle_grinder.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">PT-AG-125PRO</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">FORGEWORK</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Pro Angle Grinder</h3>
+                </header>
+                <footer class="pt-gutter-md mt-auto grid grid-cols-2 gap-gutter-sm border-t border-light-outline-variant">
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">View Details</span>
+                  </a>
+                  <a href="../contact/Contact.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Enquire Now</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-product data-category="hammers" data-brand="KRONOS" data-search="sds rotary hammer pt-rh-2600 kronos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant hover:border-light-secondary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+              <div class="bg-brand-black aspect-[4/3] w-full overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnQLHdt9U4PsX48BHmNbrbbLUN9tpmLe0NWO5NRNMqYitDzjazpENjG0vjXvjD949mqQoukOynjl7Gk9wdTHANnHCGYfC2SDGKQMjlWMDjl3CGLMsodpMDz64uag_D1LtNnr9dRPtNuyMHICzYz6BL04WsxSZHZlSfSaA__Je5-FweJJCmDVPMqlW8S6abYpqBys9Oq-JO6peyxve-KySc4E4BhfcKuJHTc4H0gKwyRBrIg6LCcu23UfUQ" alt="SDS Rotary Hammer PT-RH-2600" class="w-full h-full object-cover" data-stitch-original-src="0cca165fdec388a8===../../images/cat_rotary_hammer.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">PT-RH-2600</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">KRONOS</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">SDS Rotary Hammer</h3>
+                </header>
+                <footer class="pt-gutter-md mt-auto grid grid-cols-2 gap-gutter-sm border-t border-light-outline-variant">
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">View Details</span>
+                  </a>
+                  <a href="../contact/Contact.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Enquire Now</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article data-product data-category="cutting" data-brand="TITANBLADE" data-search="industrial circular saw pt-cs-190m titanblade" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant hover:border-light-secondary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+              <div class="bg-brand-black aspect-[4/3] w-full overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSS-0bfzs9gqHD8GJdiBEB5eLQfSqWO3xJyaMAuthOXM8o8aKOaTdMhAdA1q6om-vIchrvjCN2lpSwU5EScABOdTofu9EOEJE2e-kfrBbpp1ca931_bZMSMcjv0g-nZEh_GqFoFMjWMFLr6M5U_FU6JX6S7QFSMOW_H-DEWVQ5yN-LgAA0bSU7gZ27WfBWRwyGCJh3OzOrUqaJj7IYLnX3vVLou-QS3vB4X9el3ss4NcVSl612N3OdZQ" alt="Industrial Circular Saw PT-CS-190M" class="w-full h-full object-cover" data-stitch-original-src="dd839418a53316cd===../../images/cat_cutting_tool.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">PT-CS-190M</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">TITANBLADE</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Industrial Circular Saw</h3>
+                </header>
+                <footer class="pt-gutter-md mt-auto grid grid-cols-2 gap-gutter-sm border-t border-light-outline-variant">
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">View Details</span>
+                  </a>
+                  <a href="../contact/Contact.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Enquire Now</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article data-product data-category="welding" data-brand="VOLTARC" data-search="inverter arc welder pt-wld-200 voltarc" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant hover:border-light-secondary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+              <div class="bg-brand-black aspect-[4/3] w-full overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCP0nFoOfFQrMoL8g5QLVt03xG1fbUx9yoSvSYjV1G8YnSpH4zeuV88qNI114AWSBvuGESGDke0yZi6x-t-TbzrvHavxOQHT1ZZD35wnhkaUaNZbeP4gHsS7wBSyNlnhWWa9DFL5iB3u2fdV_W5gsjc64ycRxEJ_kjLFGzZP8tIGWs4CcidOxcfPb-0-2ZH4J7LXK9JduFzy9m1HXhO7OkveEUkvccocA-knOnIy9qnhaVsq-S7L2_dPwtqsDE" alt="Inverter Arc Welder PT-WLD-200" class="w-full h-full object-cover" data-stitch-original-src="09b9d033c6ae6dd3===../../images/cat_welding_machine.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">PT-WLD-200</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">VOLTARC</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Inverter Arc Welder</h3>
+                </header>
+                <footer class="pt-gutter-md mt-auto grid grid-cols-2 gap-gutter-sm border-t border-light-outline-variant">
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">View Details</span>
+                  </a>
+                  <a href="../contact/Contact.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Enquire Now</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article data-product data-category="accessories" data-brand="TITANBLADE" data-search="cobalt drill &amp; disc kit pt-acc-42s titanblade" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant hover:border-light-secondary rounded-md overflow-hidden flex flex-col h-full transition-colors duration-state-change">
+              <div class="bg-brand-black aspect-[4/3] w-full overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0_8pyX6FuZLZZLIv2AUZe6CwxRiM4mIf_2qL_i1lwDB7QI8zUPrj0XDBRb6Q5fOZhs0v4--fHt5hH9EV96iR9dnLXlcVhHqgcqyq_YTImd_SY-SX2HV2oiTgUtO2MJxiuCBQPxlx_6UNTr7p91wbYMfXW5t3ZOkByytxeKSlrt1SOiis_WMybCccAFDog-pZ1OwXjzg5PPRcX_xnoiU_ZRAr2z5IZpxmfahYP2oTgsIp0qr23IQ_7uQ" alt="Cobalt Drill and Disc Kit PT-ACC-42S" class="w-full h-full object-cover" data-stitch-original-src="1e7e784a78af87fc===../../images/cat_accessories.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">PT-ACC-42S</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">TITANBLADE</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Cobalt Drill &amp; Disc Kit</h3>
+                </header>
+                <footer class="pt-gutter-md mt-auto grid grid-cols-2 gap-gutter-sm border-t border-light-outline-variant">
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">View Details</span>
+                  </a>
+                  <a href="../contact/Contact.html" class="inline-flex items-center justify-center px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Enquire Now</span>
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <div id="empty-state" hidden class="bg-light-surface border border-light-outline-variant rounded-md p-12 text-center">
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface mb-gutter-xs">No matching equipment found</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Adjust your search term or reset the category and brand filters.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-brand-black text-brand-white border-t border-neutral-20">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-2 h-6 bg-brand-red inline-block rounded-sm" aria-hidden="true"></span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-white">PERFECT TOOLS</span>
+        </div>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-dark-primary uppercase">Power. Precision. Performance.</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-neutral-80">
+          Industrial power tools, hardware, and workshop equipment supplier for professional trades and engineering teams.
+        </p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md text-brand-white uppercase">Navigation</h3>
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="../home/Homepage.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Home</a></li>
+          <li><a href="../catalogue/ProductsCatalogue.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Products</a></li>
+          <li><a href="../home/Homepage.html#categories" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Categories</a></li>
+          <li><a href="../brands/Brands.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Brands</a></li>
+          <li><a href="../about/AboutUs.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">About Us</a></li>
+          <li><a href="../contact/Contact.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md text-brand-white uppercase">Contact Details</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-neutral-80">
+          <li>Phone: [Insert Phone Number]</li>
+          <li>Email: [Insert Email Address]</li>
+          <li>Address: [Insert Business Address]</li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md text-brand-white uppercase">Connect</h3>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#" aria-label="LinkedIn" class="px-3 py-2 rounded border border-neutral-20 bg-neutral-10 font-label text-label-md text-neutral-80 hover:text-brand-white hover:border-brand-red transition-colors duration-state-change">LinkedIn</a>
+          <a href="#" aria-label="Instagram" class="px-3 py-2 rounded border border-neutral-20 bg-neutral-10 font-label text-label-md text-neutral-80 hover:text-brand-white hover:border-brand-red transition-colors duration-state-change">Instagram</a>
+          <a href="#" aria-label="YouTube" class="px-3 py-2 rounded border border-neutral-20 bg-neutral-10 font-label text-label-md text-neutral-80 hover:text-brand-white hover:border-brand-red transition-colors duration-state-change">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-neutral-20 py-gutter-md">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-neutral-70">
+        <span>PERFECT TOOLS — Power. Precision. Performance.</span>
+        <span>Industrial Power Tools &amp; Equipment Catalogue</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    const searchInput = document.getElementById('catalogue-search');
+    const categoryRadios = document.querySelectorAll('input[name="category"]');
+    const brandRadios = document.querySelectorAll('input[name="brand"]');
+    const resetBtn = document.getElementById('reset-filters');
+    const products = document.querySelectorAll('[data-product]');
+    const countLabel = document.getElementById('results-count');
+    const emptyState = document.getElementById('empty-state');
+
+    function filterProducts() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+      const cat = document.querySelector('input[name="category"]:checked').value;
+      const brand = document.querySelector('input[name="brand"]:checked').value;
+      let visible = 0;
+
+      products.forEach((card) => {
+        const matchesCat = cat === 'all' || card.dataset.category === cat;
+        const matchesBrand = brand === 'all' || card.dataset.brand === brand;
+        const matchesSearch = !q || card.dataset.search.includes(q);
+        if (matchesCat && matchesBrand && matchesSearch) {
+          card.removeAttribute('hidden');
+          visible++;
+        } else {
+          card.setAttribute('hidden', '');
+        }
+      });
+
+      countLabel.textContent = `Showing ${visible} product${visible === 1 ? '' : 's'}`;
+      if (visible === 0) {
+        emptyState.removeAttribute('hidden');
+      } else {
+        emptyState.setAttribute('hidden', '');
+      }
+    }
+
+    searchInput.addEventListener('input', filterProducts);
+    categoryRadios.forEach((r) => r.addEventListener('change', filterProducts));
+    brandRadios.forEach((r) => r.addEventListener('change', filterProducts));
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      document.querySelector('input[name="category"][value="all"]').checked = true;
+      document.querySelector('input[name="brand"][value="all"]').checked = true;
+      filterProducts();
+    });
+  </script>
+
+
+</body></html>

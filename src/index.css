@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@theme {
+  /* ToolForge Industrial Brand Palette */
+  --color-brand-orange: #FF6A00;
+  --color-brand-orange-hover: #E05D00;
+  --color-brand-black: #0B0B0B;
+  --color-brand-charcoal: #222222;
+  --color-brand-white: #F5F5F5;
+
+  --color-neutral-10: #161618;
+  --color-neutral-20: #222222;
+  --color-neutral-40: #5A5A5E;
+  --color-neutral-70: #B0B0B5;
+  --color-neutral-80: #D1D1D5;
+  --color-neutral-90: #EAEAEA;
+  --color-neutral-95: #F5F5F5;
+
+  /* Light Mode Semantic Tokens (WCAG AA contrast verified) */
+  --color-light-primary: #B84700;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #FF6A00;
+  --color-light-on-primary-container: #0B0B0B;
+  --color-light-secondary: #222222;
+  --color-light-on-secondary: #F5F5F5;
+  --color-light-secondary-container: #EBEBEB;
+  --color-light-on-secondary-container: #0B0B0B;
+  --color-light-tertiary: #005468;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-background: #F5F5F5;
+  --color-light-on-background: #0B0B0B;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #E0E0E0;
+  --color-light-surface-container-low: #F5F5F5;
+  --color-light-surface-container: #EEEEEE;
+  --color-light-surface-container-high: #E6E6E6;
+  --color-light-surface-container-highest: #DCDCDC;
+  --color-light-on-surface: #0B0B0B;
+  --color-light-on-surface-variant: #444448;
+  --color-light-outline: #707075;
+  --color-light-outline-variant: #E2E2E5;
+  --color-light-inverse-surface: #0B0B0B;
+  --color-light-inverse-on-surface: #F5F5F5;
+
+  /* Dark Mode Semantic Tokens */
+  --color-dark-primary: #FF8C3B;
+  --color-dark-on-primary: #0B0B0B;
+  --color-dark-primary-container: #FF6A00;
+  --color-dark-on-primary-container: #0B0B0B;
+  --color-dark-secondary: #EAEAEA;
+  --color-dark-on-secondary: #0B0B0B;
+  --color-dark-secondary-container: #222222;
+  --color-dark-on-secondary-container: #F5F5F5;
+  --color-dark-tertiary: #82D1ED;
+  --color-dark-on-tertiary: #003543;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-background: #0B0B0B;
+  --color-dark-on-background: #F5F5F5;
+  --color-dark-surface: #0B0B0B;
+  --color-dark-surface-dim: #070707;
+  --color-dark-surface-container-low: #161618;
+  --color-dark-surface-container: #1C1C1E;
+  --color-dark-surface-container-high: #222222;
+  --color-dark-surface-container-highest: #2E2E30;
+  --color-dark-on-surface: #F5F5F5;
+  --color-dark-on-surface-variant: #B0B0B5;
+  --color-dark-outline: #707075;
+  --color-dark-outline-variant: #2C2C2F;
+  --color-dark-inverse-surface: #F5F5F5;
+  --color-dark-inverse-on-surface: #0B0B0B;
+
+  --font-display: "Red Hat Display", sans-serif;
+  --font-headline: "Red Hat Display", sans-serif;
+  --font-title: "Commissioner", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-label: "Commissioner", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+
+  --radius-sm: 2px;
+  --radius-DEFAULT: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 62px;
+  --text-display-lg--letter-spacing: -1px;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.5px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.5px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0.5px;
+  --text-mono-md--font-weight: 600;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 220ms;
+  --transition-duration-surface-exit: 150ms;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F5F5;
+    color: #0B0B0B;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}

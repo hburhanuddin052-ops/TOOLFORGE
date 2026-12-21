@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — PERFECT TOOLS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3eddbd444cd75cf7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#C8102E',
+        'brand-black': '#131315',
+        'brand-white': '#FFFFFF',
+        'neutral-10': '#1B1B1D',
+        'neutral-20': '#303032',
+        'neutral-40': '#5F5E60',
+        'neutral-70': '#ADAAAD',
+        'neutral-80': '#C8C6C8',
+        'neutral-90': '#E5E1E4',
+        'neutral-95': '#F3F0F2',
+        'light-primary': '#9E001F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C8102E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#1B1B1D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAE7EA',
+        'light-on-secondary-container': '#1B1B1D',
+        'light-tertiary': '#005468',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF8FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DCD9DC',
+        'light-surface-container-low': '#F6F3F5',
+        'light-surface-container': '#F0EDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E5E1E4',
+        'light-on-surface': '#1B1B1D',
+        'light-on-surface-variant': '#474649',
+        'light-outline': '#787679',
+        'light-outline-variant': '#E5E1E4',
+        'light-inverse-surface': '#131315',
+        'light-inverse-on-surface': '#F3F0F2',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680011',
+        'dark-primary-container': '#C8102E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#E5E1E4',
+        'dark-on-secondary': '#1B1B1D',
+        'dark-secondary-container': '#2A2A2C',
+        'dark-on-secondary-container': '#E5E1E4',
+        'dark-tertiary': '#82D1ED',
+        'dark-on-tertiary': '#003543',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131315',
+        'dark-on-background': '#E5E1E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#201F21',
+        'dark-surface-container-high': '#2A2A2C',
+        'dark-surface-container-highest': '#353437',
+        'dark-on-surface': '#E5E1E4',
+        'dark-on-surface-variant': '#ADAAAD',
+        'dark-outline': '#787679',
+        'dark-outline-variant': '#303032',
+        'dark-inverse-surface': '#F3F0F2',
+        'dark-inverse-on-surface': '#1B1B1D',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Shared Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-brand-black text-brand-white border-b border-neutral-20">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-20 flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg">
+      <a href="../home/Homepage.html" class="flex items-center gap-gutter-sm min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-red rounded-sm">
+        <span class="w-2.5 h-7 bg-brand-red inline-block rounded-sm shrink-0" aria-hidden="true"></span>
+        <span class="flex flex-col min-w-0">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-white tracking-tight leading-none truncate">PERFECT TOOLS</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-neutral-70 uppercase leading-none mt-1 truncate">Power. Precision. Performance.</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/Homepage.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Home</a>
+        <a href="../catalogue/ProductsCatalogue.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Products</a>
+        <a href="../home/Homepage.html#categories" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Categories</a>
+        <a href="../brands/Brands.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">Brands</a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white transition-colors duration-state-change py-1">About Us</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-brand-white border-b-2 border-brand-red py-1">Contact Us</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../catalogue/ProductsCatalogue.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 rounded border border-neutral-20 bg-neutral-10 text-brand-white hover:border-brand-red transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </a>
+        <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-2.5 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Enquire Now</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-neutral-20 bg-neutral-10 text-brand-white hover:border-brand-red">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-neutral-20 bg-neutral-10 px-gutter-lg py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile Navigation">
+        <a href="../home/Homepage.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Home</a>
+        <a href="../catalogue/ProductsCatalogue.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Products</a>
+        <a href="../home/Homepage.html#categories" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Categories</a>
+        <a href="../brands/Brands.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">Brands</a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-neutral-80 hover:text-brand-white py-2">About Us</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-brand-white py-2">Contact Us</a>
+        <a href="../contact/Contact.html" class="mt-2 inline-flex items-center justify-center px-gutter-lg py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="bg-light-surface border-b border-light-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase mb-gutter-xs">Direct Sales &amp; Support</p>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Contact Us</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose mt-gutter-xs">
+          Submit a product enquiry or reach our industrial equipment desk using the contact details below.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Info + Enquiry Form -->
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Contact Information Placeholders -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="bg-brand-black text-brand-white border border-neutral-20 rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-brand-white">Contact Information</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-neutral-80 mt-gutter-xs">
+                Replace these placeholders with your official PERFECT TOOLS contact details.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md border-t border-neutral-20 pt-gutter-lg">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-brand-red text-title-lg mt-0.5" aria-hidden="true">call</span>
+                <div>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-neutral-70 uppercase">Phone Number</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-brand-white">[+00 (000) 000-0000 — Insert Phone]</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-brand-red text-title-lg mt-0.5" aria-hidden="true">mail</span>
+                <div>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-neutral-70 uppercase">Email Address</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-brand-white">[sales@perfecttools.example — Insert Email]</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-brand-red text-title-lg mt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <p data-design-text-token="label-md" class="font-label text-label-md text-neutral-70 uppercase">Business Address</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-brand-white">[Unit / Street, Industrial Estate, City — Insert Address]</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enquiry Form -->
+        <div class="lg:col-span-7 bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mb-gutter-xs">Product Enquiry Form</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-gutter-lg">
+            Include the product name or model number in your message for faster quotation.
+          </p>
+
+          <form id="enquiry-form" class="flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Name</span>
+                <input type="text" required placeholder="Enter your full name" class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone</span>
+                <input type="tel" inputmode="tel" required placeholder="Enter your phone number" class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email</span>
+              <input type="email" inputmode="email" required placeholder="you@company.com" class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Message</span>
+              <textarea rows="5" required placeholder="Specify the tool model number, quantity, or technical question..." class="w-full rounded border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-3 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Send Enquiry</span>
+              </button>
+              <span id="form-status" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary font-label">
+                Enquiry recorded. Our team will respond shortly.
+              </span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-brand-black text-brand-white border-t border-neutral-20">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-2 h-6 bg-brand-red inline-block rounded-sm" aria-hidden="true"></span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-white">PERFECT TOOLS</span>
+        </div>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-dark-primary uppercase">Power. Precision. Performance.</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-neutral-80">
+          Industrial power tools, hardware, and workshop equipment supplier for professional trades and engineering teams.
+        </p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md text-brand-white uppercase">Navigation</h3>
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="../home/Homepage.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Home</a></li>
+          <li><a href="../catalogue/ProductsCatalogue.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Products</a></li>
+          <li><a href="../home/Homepage.html#categories" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Categories</a></li>
+          <li><a href="../brands/Brands.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Brands</a></li>
+          <li><a href="../about/AboutUs.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">About Us</a></li>
+          <li><a href="../contact/Contact.html" class="font-body text-body-sm text-neutral-80 hover:text-brand-white">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md text-brand-white uppercase">Contact Details</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-neutral-80">
+          <li>Phone: [Insert Phone Number]</li>
+          <li>Email: [Insert Email Address]</li>
+          <li>Address: [Insert Business Address]</li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md text-brand-white uppercase">Connect</h3>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#" aria-label="LinkedIn" class="px-3 py-2 rounded border border-neutral-20 bg-neutral-10 font-label text-label-md text-neutral-80 hover:text-brand-white hover:border-brand-red transition-colors duration-state-change">LinkedIn</a>
+          <a href="#" aria-label="Instagram" class="px-3 py-2 rounded border border-neutral-20 bg-neutral-10 font-label text-label-md text-neutral-80 hover:text-brand-white hover:border-brand-red transition-colors duration-state-change">Instagram</a>
+          <a href="#" aria-label="YouTube" class="px-3 py-2 rounded border border-neutral-20 bg-neutral-10 font-label text-label-md text-neutral-80 hover:text-brand-white hover:border-brand-red transition-colors duration-state-change">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-neutral-20 py-gutter-md">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-neutral-70">
+        <span>PERFECT TOOLS — Power. Precision. Performance.</span>
+        <span>Industrial Power Tools &amp; Equipment Catalogue</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    const enquiryForm = document.getElementById('enquiry-form');
+    const formStatus = document.getElementById('form-status');
+    if (enquiryForm && formStatus) {
+      enquiryForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formStatus.removeAttribute('hidden');
+        enquiryForm.reset();
+      });
+    }
+  </script>
+
+
+</body></html>

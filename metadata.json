@@ -1,0 +1,6 @@
+{
+  "name": "ToolForge",
+  "description": "ToolForge industrial power tools, hardware, and workshop equipment catalogue featuring product filtering, technical specifications, authorized brands, and direct product enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
