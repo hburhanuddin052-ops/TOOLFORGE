@@ -280,10 +280,21 @@ function buildSeoMeta(
       const category = getCategoryById(target.category);
       const path = `/products/${target.model.toLowerCase()}`;
       const imageUrl = toAbsoluteUrl(target.image, origin);
+      const rawDescription = `${target.brand} ${target.name} (${target.model}): ${target.keySpecSummary}. ${target.shortDescription}`;
+      const compactDescription = `${target.name} (${target.model}) — ${target.keySpecSummary}. ${target.shortDescription}`;
+      const description =
+        rawDescription.length <= 160
+          ? rawDescription
+          : compactDescription.length <= 160
+            ? compactDescription
+            : `${compactDescription
+                .slice(0, 157)
+                .replace(/[\s,.;:—-]+[^\s,.;:—-]*$/, '')
+                .replace(/[\s,.;:—-]+$/, '')}…`;
 
       return {
         title: `${target.name} ${target.model} — ToolForge`,
-        description: `${target.brand} ${target.name} (${target.model}): ${target.keySpecSummary}. ${target.shortDescription}`,
+        description,
         canonicalPath: path,
         ogType: 'product',
         ogImage: imageUrl,
