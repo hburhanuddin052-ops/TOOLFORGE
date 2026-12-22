@@ -70,8 +70,15 @@ export default defineConfig(({mode}) => {
             next = next.replaceAll(PLACEHOLDER_ORIGIN, siteUrl);
           }
           if (gscToken) {
-            const metaTag = `    <meta name="google-site-verification" content="${escapeHtmlAttr(gscToken)}" />\n`;
-            next = next.replace('</head>', `${metaTag}  </head>`);
+            const metaTag = `<meta name="google-site-verification" content="${escapeHtmlAttr(gscToken)}" />`;
+            if (/<meta\b[^>]*name=["']google-site-verification["'][^>]*>/i.test(next)) {
+              next = next.replace(
+                /<meta\b[^>]*name=["']google-site-verification["'][^>]*>/i,
+                metaTag,
+              );
+            } else {
+              next = next.replace('</head>', `    ${metaTag}\n  </head>`);
+            }
           }
           return next;
         },
