@@ -15,7 +15,7 @@ import { SafeImage } from '../components/SafeImage';
 
 type SortOption = 'newest' | 'oldest' | 'shortest';
 
-const ARTICLES_PER_PAGE = 6;
+const ARTICLES_PER_PAGE = 12;
 
 interface BlogPageProps {
   initialCategory: BlogCategory | 'all';

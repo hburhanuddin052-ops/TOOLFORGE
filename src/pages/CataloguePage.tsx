@@ -196,9 +196,16 @@ export function CataloguePage({
                     onChange={() => onCategoryChange(category.id)}
                     className="accent-brand-orange w-4 h-4 cursor-pointer"
                   />
-                  <span className="font-body text-body-sm text-light-on-surface">
+                  <a
+                    href={`/products/${category.slug}`}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onCategoryChange(category.id);
+                    }}
+                    className="font-body text-body-sm text-light-on-surface hover:text-light-primary transition-colors duration-state-change"
+                  >
                     {category.name}
-                  </span>
+                  </a>
                 </label>
               ))}
             </fieldset>
@@ -284,6 +291,56 @@ export function CataloguePage({
                   Reset Filters
                 </button>
               </div>
+            )}
+
+            {activeCategoryInfo && (
+              <section
+                aria-labelledby="category-guide-heading"
+                className="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm mt-2"
+              >
+                <h2
+                  id="category-guide-heading"
+                  className="font-headline text-title-lg text-light-on-surface"
+                >
+                  Selecting {activeCategoryInfo.name}
+                </h2>
+                <p className="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                  {activeCategoryInfo.seoIntro}{' '}
+                  {activeCategoryInfo.seoDescription} Before finalizing an order
+                  for your workshop or jobsite crew, compare rated input power,
+                  chuck or arbor compatibility, net weight, and voltage
+                  specifications directly on each model detail page. Standardized
+                  fittings let teams share drill bits, cutting discs, blades, and
+                  chisels across compatible machines while keeping consumables
+                  organized.
+                </p>
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 font-label text-label-md">
+                  <a
+                    href="/blog/industrial-power-tools-guide"
+                    className="text-light-primary hover:underline"
+                  >
+                    Industrial Power Tools Guide
+                  </a>
+                  <a
+                    href="/blog/power-tool-maintenance"
+                    className="text-light-primary hover:underline"
+                  >
+                    Maintenance &amp; Care Guide
+                  </a>
+                  <a
+                    href="/blog/power-tool-safety-tips"
+                    className="text-light-primary hover:underline"
+                  >
+                    Workshop Safety Checklist
+                  </a>
+                  <a
+                    href="/contact-us"
+                    className="text-light-primary hover:underline"
+                  >
+                    Request Bulk Quote
+                  </a>
+                </div>
+              </section>
             )}
           </div>
         </div>

@@ -336,6 +336,57 @@ export function ContactPage({
           </div>
         </div>
       </section>
+
+      {/* Enquiry Guidance & Helpful Links */}
+      <section className="bg-light-surface border-t border-light-outline-variant py-12">
+        <div className="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+          <div className="flex flex-col gap-gutter-xs">
+            <h2 className="font-headline text-title-lg text-light-on-surface">
+              What to Include in Your Quote Request
+            </h2>
+            <p className="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+              Share the model number (for example, PT-DRL-850X or PT-AG-125PRO),
+              required quantity, primary material being worked, and preferred
+              voltage or accessory kits so our desk can answer accurately on the
+              first reply.
+            </p>
+          </div>
+          <div className="flex flex-col gap-gutter-xs">
+            <h2 className="font-headline text-title-lg text-light-on-surface">
+              Spare Parts &amp; Consumable Matching
+            </h2>
+            <p className="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+              If you are sourcing replacement carbide saw blades, thin abrasive
+              cutting discs, cobalt twist drill bits, or SDS-Plus and SDS-Max
+              chisels, note the bore diameter or spindle thread on your existing
+              machine to confirm compatibility.
+            </p>
+          </div>
+          <div className="flex flex-col gap-gutter-xs">
+            <h2 className="font-headline text-title-lg text-light-on-surface">
+              Explore Before You Enquire
+            </h2>
+            <p className="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+              Compare technical specifications in our{' '}
+              <a
+                href="/products"
+                className="text-light-primary font-label hover:underline"
+              >
+                Products Catalogue
+              </a>{' '}
+              or read practical buying checklists, maintenance schedules, and
+              safety guides inside the{' '}
+              <a
+                href="/blog"
+                className="text-light-primary font-label hover:underline"
+              >
+                ToolForge Knowledge Hub
+              </a>
+              .
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

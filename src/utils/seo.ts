@@ -15,7 +15,7 @@ import {
 import type { BlogArticle } from '../types/blog';
 import type { PageRoute } from '../components/Header';
 
-interface SeoMeta {
+export interface SeoMeta {
   title: string;
   description: string;
   canonicalPath: string;
@@ -135,16 +135,17 @@ function buildOrganizationSchema(origin: string) {
   };
 }
 
-function buildSeoMeta(
+export function buildSeoMeta(
   page: PageRoute,
   options?: {
     product?: Product;
     category?: CategoryInfo;
     article?: BlogArticle;
     hasFilterParams?: boolean;
+    originOverride?: string;
   },
 ): SeoMeta {
-  const origin = getCanonicalOrigin();
+  const origin = normalizeOrigin(options?.originOverride) ?? getCanonicalOrigin();
   const defaultImage = toAbsoluteUrl(IMAGES.heroAction, origin);
   const defaultImageAlt =
     'Industrial fabricator operating a heavy-duty angle grinder in a workshop';
