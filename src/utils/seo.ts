@@ -5,6 +5,7 @@ import {
   getPublishedArticles,
 } from '../data/blog';
 import {
+  BRANDS,
   IMAGES,
   PRODUCTS,
   getCategoryById,
@@ -129,7 +130,24 @@ function buildOrganizationSchema(origin: string) {
     name: 'ToolForge',
     slogan: 'Power. Precision. Performance.',
     url: `${origin}/`,
-    logo: `${origin}/brand/toolforge-icon-512.png`,
+    image: `${origin}${IMAGES.heroAction}`,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${origin}/brand/toolforge-icon-512.png`,
+      width: 512,
+      height: 512,
+      caption: 'ToolForge',
+    },
+    knowsAbout: [
+      'Industrial Power Tools',
+      'Drilling Machines',
+      'Angle Grinders',
+      'Rotary Hammers',
+      'Demolition Hammers',
+      'Circular Saws',
+      'Cutting Machines',
+      'Welding Machines',
+    ],
     description:
       'Industrial power tools, hardware, and workshop equipment supplier for professional trades, fabrication facilities, and maintenance teams.',
   };
@@ -192,19 +210,25 @@ export function buildSeoMeta(
               buildOrganizationSchema(origin),
               {
                 '@type': 'CollectionPage',
+                '@id': `${categoryUrl}#collection`,
                 name: `${activeCategory.name} — ToolForge`,
                 description: activeCategory.seoDescription,
                 url: categoryUrl,
                 mainEntity: {
-                  '@type': 'ItemList',
-                  numberOfItems: matchingProducts.length,
-                  itemListElement: matchingProducts.map((item, idx) => ({
-                    '@type': 'ListItem',
-                    position: idx + 1,
-                    name: `${item.name} (${item.model})`,
-                    url: `${origin}/products/${item.model.toLowerCase()}`,
-                  })),
+                  '@id': `${categoryUrl}#itemlist`,
                 },
+              },
+              {
+                '@type': 'ItemList',
+                '@id': `${categoryUrl}#itemlist`,
+                name: activeCategory.name,
+                numberOfItems: matchingProducts.length,
+                itemListElement: matchingProducts.map((item, idx) => ({
+                  '@type': 'ListItem',
+                  position: idx + 1,
+                  name: `${item.name} (${item.model})`,
+                  url: `${origin}/products/${item.model.toLowerCase()}`,
+                })),
               },
               {
                 '@type': 'BreadcrumbList',
@@ -249,20 +273,26 @@ export function buildSeoMeta(
             buildOrganizationSchema(origin),
             {
               '@type': 'CollectionPage',
+              '@id': `${origin}/products#collection`,
               name: 'ToolForge Power Tools Catalogue',
               description:
                 'Complete catalogue of industrial power tools, welding equipment, and precision consumables.',
               url: `${origin}/products`,
               mainEntity: {
-                '@type': 'ItemList',
-                numberOfItems: PRODUCTS.length,
-                itemListElement: PRODUCTS.map((item, idx) => ({
-                  '@type': 'ListItem',
-                  position: idx + 1,
-                  name: `${item.name} (${item.model})`,
-                  url: `${origin}/products/${item.model.toLowerCase()}`,
-                })),
+                '@id': `${origin}/products#itemlist`,
               },
+            },
+            {
+              '@type': 'ItemList',
+              '@id': `${origin}/products#itemlist`,
+              name: 'ToolForge Power Tools Catalogue',
+              numberOfItems: PRODUCTS.length,
+              itemListElement: PRODUCTS.map((item, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: `${item.name} (${item.model})`,
+                url: `${origin}/products/${item.model.toLowerCase()}`,
+              })),
             },
             {
               '@type': 'BreadcrumbList',
@@ -314,24 +344,23 @@ export function buildSeoMeta(
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
+            buildOrganizationSchema(origin),
             {
-              '@type': 'Product',
-              name: target.name,
-              sku: target.model,
-              mpn: target.model,
-              category: category?.name ?? target.category,
-              brand: {
-                '@type': 'Brand',
-                name: target.brand,
-              },
+              '@type': 'ItemPage',
+              '@id': `${origin}${path}#webpage`,
+              name: `${target.name} (${target.model})`,
               description: target.detailDescription,
-              image: [imageUrl],
               url: `${origin}${path}`,
-              additionalProperty: target.specs.map((spec) => ({
-                '@type': 'PropertyValue',
-                name: spec.label,
-                value: spec.value,
-              })),
+              image: [imageUrl],
+              primaryImageOfPage: {
+                '@type': 'ImageObject',
+                url: imageUrl,
+                caption: target.imageAlt,
+              },
+              publisher: {
+                '@id': `${origin}/#organization`,
+              },
+              inLanguage: 'en',
             },
             {
               '@type': 'BreadcrumbList',
@@ -394,10 +423,28 @@ export function buildSeoMeta(
             buildOrganizationSchema(origin),
             {
               '@type': 'WebPage',
+              '@id': `${origin}/brands#webpage`,
               name: 'Industrial Brands — ToolForge',
               description:
                 'Industrial power tool and accessory brands supplied by ToolForge.',
               url: `${origin}/brands`,
+              mainEntity: {
+                '@id': `${origin}/brands#itemlist`,
+              },
+            },
+            {
+              '@type': 'ItemList',
+              '@id': `${origin}/brands#itemlist`,
+              name: 'Industrial Power Tool Brands',
+              numberOfItems: BRANDS.length,
+              itemListElement: BRANDS.map((brand, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: brand.fullName,
+                url: brand.hasCatalogueFilter
+                  ? `${origin}/products?brand=${brand.name}`
+                  : `${origin}/brands`,
+              })),
             },
             {
               '@type': 'BreadcrumbList',
@@ -488,6 +535,9 @@ export function buildSeoMeta(
               publisher: {
                 '@id': `${origin}/#organization`,
               },
+              mainEntity: {
+                '@id': `${origin}/blog#itemlist`,
+              },
               blogPost: publishedArticles.map((item) => ({
                 '@type': 'BlogPosting',
                 headline: item.title,
@@ -495,6 +545,18 @@ export function buildSeoMeta(
                 datePublished: item.publishedAt,
                 dateModified: item.updatedAt ?? item.publishedAt,
                 image: toAbsoluteUrl(item.featuredImage, origin),
+              })),
+            },
+            {
+              '@type': 'ItemList',
+              '@id': `${origin}/blog#itemlist`,
+              name: 'ToolForge Knowledge Hub Articles',
+              numberOfItems: publishedArticles.length,
+              itemListElement: publishedArticles.map((item, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: item.title,
+                url: `${origin}/blog/${item.slug}`,
               })),
             },
             {

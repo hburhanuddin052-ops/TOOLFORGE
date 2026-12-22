@@ -167,14 +167,14 @@ export const BLOG_ARTICLES_PART_1: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Hand and Power Tools — Safety and Health Topics',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
-      },
-      {
         title: 'Work Equipment and Machinery Safety',
         publisher: 'Health and Safety Executive (HSE)',
         url: 'https://www.hse.gov.uk/work-equipment-machinery/index.htm',
+      },
+      {
+        title: 'Electrical Safety for Industrial Equipment',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/electricity/index.htm',
       },
     ],
     relatedProductModels: ['PT-DRL-850X', 'PT-AG-125PRO', 'PT-WLD-200'],
@@ -318,14 +318,14 @@ export const BLOG_ARTICLES_PART_1: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Hand and Power Tools Overview',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Work Equipment and Machinery Safety',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/work-equipment-machinery/index.htm',
       },
       {
-        title: 'Standards and Conformity Assessment',
-        publisher: 'American National Standards Institute (ANSI)',
-        url: 'https://www.ansi.org/',
+        title: 'Hand-Arm Vibration Guidance for Power Tool Users',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/vibration/hav/index.htm',
       },
     ],
     relatedProductModels: ['PT-DRL-850X', 'PT-RH-2600', 'PT-ACC-42S'],
@@ -459,14 +459,14 @@ export const BLOG_ARTICLES_PART_1: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Abrasive Wheel Equipment — OSHA Hand and Power Tools',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Welding and Fabrication Safety Guidance',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/welding/index.htm',
       },
       {
-        title: 'Welding and Fabrication Safety Resources',
-        publisher: 'American Welding Society (AWS)',
-        url: 'https://www.aws.org/',
+        title: 'Personal Protective Equipment (PPE) at Work',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/ppe/index.htm',
       },
     ],
     relatedProductModels: ['PT-AG-125PRO', 'PT-ACC-42S', 'PT-CM-355'],
@@ -625,9 +625,14 @@ export const BLOG_ARTICLES_PART_1: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Hand and Power Tools Safety Guide',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Work Equipment and Machinery Safety',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/work-equipment-machinery/index.htm',
+      },
+      {
+        title: 'Hand-Arm Vibration Exposure Control',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/vibration/hav/index.htm',
       },
     ],
     relatedProductModels: ['PT-SD-12V', 'PT-DRL-850X', 'PT-RH-2600'],
@@ -772,9 +777,9 @@ export const BLOG_ARTICLES_PART_1: BlogArticle[] = [
         url: 'https://www.hse.gov.uk/work-equipment-machinery/index.htm',
       },
       {
-        title: 'Hand and Power Tools Safety Standards',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Electrical Safety for Corded Power Tools',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/electricity/index.htm',
       },
     ],
     relatedProductModels: ['PT-AG-125PRO', 'PT-DRL-850X', 'PT-ACC-42S'],

@@ -577,15 +577,15 @@ export function BlogArticlePage({
                 <a
                   href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary font-label text-label-sm whitespace-nowrap transition-colors duration-state-change"
                 >
                   LinkedIn
                 </a>
                 <a
-                  href={`https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`}
+                  href={`https://x.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary font-label text-label-sm whitespace-nowrap transition-colors duration-state-change"
                 >
                   X
@@ -593,7 +593,7 @@ export function BlogArticlePage({
                 <a
                   href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-secondary font-label text-label-sm whitespace-nowrap transition-colors duration-state-change"
                 >
                   Facebook

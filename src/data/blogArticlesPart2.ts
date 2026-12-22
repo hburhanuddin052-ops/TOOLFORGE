@@ -140,9 +140,9 @@ export const BLOG_ARTICLES_PART_2: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Hand and Power Tools Safety Guide',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Hand-Arm Vibration Guidance for Drilling Equipment',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/vibration/hav/index.htm',
       },
       {
         title: 'Work Equipment and Machinery Guidance',
@@ -283,14 +283,14 @@ export const BLOG_ARTICLES_PART_2: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Hand and Power Tools Safety',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Work Equipment and Machinery Safety',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/work-equipment-machinery/index.htm',
       },
       {
-        title: 'Noise and Hearing Loss Prevention for Workshops',
-        publisher: 'National Institute for Occupational Safety and Health (NIOSH)',
-        url: 'https://www.cdc.gov/niosh/topics/noise/',
+        title: 'Noise and Hearing Protection at Work',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/noise/index.htm',
       },
     ],
     relatedProductModels: ['PT-IW-680', 'PT-AG-125PRO', 'PT-CS-190M'],
@@ -421,14 +421,14 @@ export const BLOG_ARTICLES_PART_2: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Machine Guarding and Saw Safety',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
-      },
-      {
         title: 'Work Equipment and Machinery Guidance',
         publisher: 'Health and Safety Executive (HSE)',
         url: 'https://www.hse.gov.uk/work-equipment-machinery/index.htm',
+      },
+      {
+        title: 'Personal Protective Equipment (PPE) at Work',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/ppe/index.htm',
       },
     ],
     relatedProductModels: ['PT-CM-355', 'PT-CS-190M', 'PT-ACC-42S'],
@@ -552,14 +552,14 @@ export const BLOG_ARTICLES_PART_2: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Hand and Power Tools — OSHA Safety Standards',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Personal Protective Equipment (PPE) at Work',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/ppe/index.htm',
       },
       {
-        title: 'Noise and Occupational Safety Research',
-        publisher: 'National Institute for Occupational Safety and Health (NIOSH)',
-        url: 'https://www.cdc.gov/niosh/topics/noise/',
+        title: 'Noise and Hearing Protection at Work',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/noise/index.htm',
       },
       {
         title: 'Work Equipment and Machinery Safety',
@@ -697,9 +697,9 @@ export const BLOG_ARTICLES_PART_2: BlogArticle[] = [
     ],
     references: [
       {
-        title: 'Electrical Safety and Power Tools — OSHA',
-        publisher: 'Occupational Safety and Health Administration (OSHA)',
-        url: 'https://www.osha.gov/hand-power-tools',
+        title: 'Electrical Safety for Industrial Equipment',
+        publisher: 'Health and Safety Executive (HSE)',
+        url: 'https://www.hse.gov.uk/electricity/index.htm',
       },
       {
         title: 'Maintaining Work Equipment Safely',
