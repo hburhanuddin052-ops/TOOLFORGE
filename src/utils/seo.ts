@@ -1,4 +1,10 @@
 import {
+  BLOG_HERO_ALT,
+  BLOG_HERO_IMAGE,
+  getCategorySlugFromName,
+  getPublishedArticles,
+} from '../data/blog';
+import {
   IMAGES,
   PRODUCTS,
   getCategoryById,
@@ -6,16 +12,19 @@ import {
   type CategoryInfo,
   type Product,
 } from '../data/catalog';
+import type { BlogArticle } from '../types/blog';
 import type { PageRoute } from '../components/Header';
 
 interface SeoMeta {
   title: string;
   description: string;
   canonicalPath: string;
-  ogType: 'website' | 'product';
+  ogType: 'website' | 'product' | 'article';
   ogImage: string;
   ogImageAlt: string;
   robots: string;
+  publishedTime?: string;
+  modifiedTime?: string;
   jsonLd: Record<string, unknown>;
 }
 
@@ -131,6 +140,7 @@ function buildSeoMeta(
   options?: {
     product?: Product;
     category?: CategoryInfo;
+    article?: BlogArticle;
     hasFilterParams?: boolean;
   },
 ): SeoMeta {
@@ -452,6 +462,158 @@ function buildSeoMeta(
         },
       };
 
+    case 'blog': {
+      const publishedArticles = getPublishedArticles();
+      return {
+        title: 'ToolForge Knowledge Hub — Power Tool Guides & Tips',
+        description:
+          'Read practical industrial power tool guides, how-to tutorials, safety checklists, maintenance advice, and buying comparisons from the ToolForge Knowledge Hub.',
+        canonicalPath: '/blog',
+        ogType: 'website',
+        ogImage: toAbsoluteUrl(BLOG_HERO_IMAGE, origin),
+        ogImageAlt: BLOG_HERO_ALT,
+        robots,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            buildOrganizationSchema(origin),
+            {
+              '@type': 'Blog',
+              '@id': `${origin}/blog#blog`,
+              name: 'ToolForge Knowledge Hub',
+              description:
+                'Expert guides, practical tips and insights about professional power tools.',
+              url: `${origin}/blog`,
+              publisher: {
+                '@id': `${origin}/#organization`,
+              },
+              blogPost: publishedArticles.map((item) => ({
+                '@type': 'BlogPosting',
+                headline: item.title,
+                url: `${origin}/blog/${item.slug}`,
+                datePublished: item.publishedAt,
+                dateModified: item.updatedAt ?? item.publishedAt,
+                image: toAbsoluteUrl(item.featuredImage, origin),
+              })),
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                {
+                  '@type': 'ListItem',
+                  position: 1,
+                  name: 'Home',
+                  item: `${origin}/`,
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'Blog',
+                  item: `${origin}/blog`,
+                },
+              ],
+            },
+          ],
+        },
+      };
+    }
+
+    case 'blog-article': {
+      const article = options?.article;
+      if (!article) {
+        return {
+          title: 'Article Not Found — ToolForge Knowledge Hub',
+          description:
+            'The requested article could not be found. Browse all published power tool guides in the ToolForge Knowledge Hub.',
+          canonicalPath: '/blog',
+          ogType: 'website',
+          ogImage: toAbsoluteUrl(BLOG_HERO_IMAGE, origin),
+          ogImageAlt: BLOG_HERO_ALT,
+          robots: 'noindex, follow',
+          jsonLd: {
+            '@context': 'https://schema.org',
+            '@graph': [buildOrganizationSchema(origin)],
+          },
+        };
+      }
+
+      const articlePath = `/blog/${article.slug}`;
+      const articleUrl = `${origin}${articlePath}`;
+      const imageUrl = toAbsoluteUrl(article.featuredImage, origin);
+
+      return {
+        title: article.seoTitle,
+        description: article.metaDescription,
+        canonicalPath: articlePath,
+        ogType: 'article',
+        ogImage: imageUrl,
+        ogImageAlt: article.featuredImageAlt,
+        robots: article.status === 'published' ? 'index, follow' : 'noindex, nofollow',
+        publishedTime: article.publishedAt,
+        modifiedTime: article.updatedAt ?? article.publishedAt,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            buildOrganizationSchema(origin),
+            {
+              '@type': 'BlogPosting',
+              '@id': `${articleUrl}#article`,
+              mainEntityOfPage: {
+                '@type': 'WebPage',
+                '@id': articleUrl,
+              },
+              headline: article.title,
+              description: article.metaDescription,
+              image: [imageUrl],
+              datePublished: article.publishedAt,
+              dateModified: article.updatedAt ?? article.publishedAt,
+              author: {
+                '@type': 'Organization',
+                name: article.author.name,
+                url: `${origin}/about-us`,
+              },
+              publisher: {
+                '@id': `${origin}/#organization`,
+              },
+              articleSection: article.category,
+              keywords: [article.primaryKeyword, ...article.secondaryKeywords].join(', '),
+              url: articleUrl,
+              isAccessibleForFree: true,
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                {
+                  '@type': 'ListItem',
+                  position: 1,
+                  name: 'Home',
+                  item: `${origin}/`,
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'Blog',
+                  item: `${origin}/blog`,
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: article.category,
+                  item: `${origin}/blog?category=${getCategorySlugFromName(article.category)}`,
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 4,
+                  name: article.title,
+                  item: articleUrl,
+                },
+              ],
+            },
+          ],
+        },
+      };
+    }
+
     case 'contact':
       return {
         title: 'Contact Us & Tool Enquiries — ToolForge',
@@ -495,11 +657,21 @@ function buildSeoMeta(
   }
 }
 
+function removeMetaTag(attr: 'name' | 'property', key: string) {
+  const existing = document.head.querySelector<HTMLMetaElement>(
+    `meta[${attr}="${key}"]`,
+  );
+  if (existing) {
+    existing.remove();
+  }
+}
+
 export function applyPageSeo(
   page: PageRoute,
   options?: {
     product?: Product;
     category?: CategoryInfo;
+    article?: BlogArticle;
     hasFilterParams?: boolean;
   },
 ): { title: string; path: string } {
@@ -515,6 +687,16 @@ export function applyPageSeo(
   setMetaTag('property', 'og:url', fullUrl);
   setMetaTag('property', 'og:image', meta.ogImage);
   setMetaTag('property', 'og:image:alt', meta.ogImageAlt);
+  if (meta.publishedTime) {
+    setMetaTag('property', 'article:published_time', meta.publishedTime);
+  } else {
+    removeMetaTag('property', 'article:published_time');
+  }
+  if (meta.modifiedTime) {
+    setMetaTag('property', 'article:modified_time', meta.modifiedTime);
+  } else {
+    removeMetaTag('property', 'article:modified_time');
+  }
   setMetaTag('name', 'twitter:title', meta.title);
   setMetaTag('name', 'twitter:description', meta.description);
   setMetaTag('name', 'twitter:image', meta.ogImage);

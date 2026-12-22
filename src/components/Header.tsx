@@ -8,12 +8,13 @@ export type PageRoute =
   | 'product-details'
   | 'brands'
   | 'about'
+  | 'blog'
+  | 'blog-article'
   | 'contact';
 
 interface HeaderProps {
   currentPage: PageRoute;
   onNavigate: (page: PageRoute) => void;
-  onNavigateCategories: () => void;
   onQuickSearch: () => void;
   onEnquireNow: () => void;
 }
@@ -21,7 +22,6 @@ interface HeaderProps {
 export function Header({
   currentPage,
   onNavigate,
-  onNavigateCategories,
   onQuickSearch,
   onEnquireNow,
 }: HeaderProps) {
@@ -46,22 +46,16 @@ export function Header({
       onClick: () => onNavigate('products'),
     },
     {
-      label: 'Categories',
-      href: '/#categories',
-      active: false,
-      onClick: onNavigateCategories,
-    },
-    {
-      label: 'Brands',
-      href: '/brands',
-      active: currentPage === 'brands',
-      onClick: () => onNavigate('brands'),
-    },
-    {
       label: 'About Us',
       href: '/about-us',
       active: currentPage === 'about',
       onClick: () => onNavigate('about'),
+    },
+    {
+      label: 'Blog',
+      href: '/blog',
+      active: currentPage === 'blog' || currentPage === 'blog-article',
+      onClick: () => onNavigate('blog'),
     },
     {
       label: 'Contact Us',

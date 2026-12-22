@@ -22,6 +22,12 @@ const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }> = {
   '/images/industrial-drilling-machine.jpg': { width: 1200, height: 896 },
   '/images/power-tool-accessories.jpg': { width: 1200, height: 896 },
   '/images/welding-machine.jpg': { width: 1200, height: 896 },
+  '/images/blog-hero.jpg': { width: 1376, height: 768 },
+  '/images/blog-maintenance.jpg': { width: 1200, height: 896 },
+  '/images/blog-safety.jpg': { width: 1200, height: 896 },
+  '/images/blog-drill-comparison.jpg': { width: 1200, height: 896 },
+  '/images/blog-workshop-essentials.jpg': { width: 1200, height: 896 },
+  '/images/blog-troubleshooting.jpg': { width: 1200, height: 896 },
 };
 
 function getWebpSource(src: string): string | null {

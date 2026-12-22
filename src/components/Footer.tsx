@@ -1,18 +1,25 @@
+import { BLOG_CATEGORIES, getCategorySlugFromName } from '../data/blog';
 import { CONTACT_DETAILS } from '../data/catalog';
+import type { BlogCategory } from '../types/blog';
 import { ToolForgeLogo } from './ToolForgeLogo';
 import type { PageRoute } from './Header';
 
 interface FooterProps {
   onNavigate: (page: PageRoute) => void;
   onNavigateCategories: () => void;
+  onNavigateBlogCategory: (category: BlogCategory | 'all') => void;
 }
 
-export function Footer({ onNavigate, onNavigateCategories }: FooterProps) {
+export function Footer({
+  onNavigate,
+  onNavigateCategories,
+  onNavigateBlogCategory,
+}: FooterProps) {
   return (
     <footer className="bg-brand-black text-brand-white border-t border-neutral-20">
-      <div className="max-w-7xl mx-auto px-gutter-lg py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div className="max-w-7xl mx-auto px-gutter-lg py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-xl">
         {/* Company Info */}
-        <div className="flex flex-col gap-gutter-sm">
+        <div className="flex flex-col gap-gutter-sm lg:col-span-1">
           <a
             href="/"
             onClick={(e) => {
@@ -29,10 +36,10 @@ export function Footer({ onNavigate, onNavigateCategories }: FooterProps) {
           </p>
         </div>
 
-        {/* Navigation Links */}
+        {/* Useful Links */}
         <div className="flex flex-col gap-gutter-sm">
           <h2 className="font-label text-label-md text-brand-white uppercase">
-            Navigation
+            Useful Links
           </h2>
           <ul className="flex flex-col gap-gutter-xs">
             <li>
@@ -85,6 +92,18 @@ export function Footer({ onNavigate, onNavigateCategories }: FooterProps) {
             </li>
             <li>
               <a
+                href="/blog"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigateBlogCategory('all');
+                }}
+                className="font-body text-body-sm text-neutral-80 hover:text-brand-white transition-colors duration-state-change"
+              >
+                Blog
+              </a>
+            </li>
+            <li>
+              <a
                 href="/about-us"
                 onClick={(e) => {
                   e.preventDefault();
@@ -107,6 +126,29 @@ export function Footer({ onNavigate, onNavigateCategories }: FooterProps) {
                 Contact Us
               </a>
             </li>
+          </ul>
+        </div>
+
+        {/* Blog Categories */}
+        <div className="flex flex-col gap-gutter-sm">
+          <h2 className="font-label text-label-md text-brand-white uppercase">
+            Blog Categories
+          </h2>
+          <ul className="flex flex-col gap-gutter-xs">
+            {BLOG_CATEGORIES.map((category) => (
+              <li key={category}>
+                <a
+                  href={`/blog?category=${getCategorySlugFromName(category)}`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigateBlogCategory(category);
+                  }}
+                  className="font-body text-body-sm text-neutral-80 hover:text-brand-white transition-colors duration-state-change"
+                >
+                  {category}
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
 
@@ -143,7 +185,7 @@ export function Footer({ onNavigate, onNavigateCategories }: FooterProps) {
           <h2 className="font-label text-label-md text-brand-white uppercase">
             Connect
           </h2>
-          <div className="flex items-center gap-gutter-sm">
+          <div className="flex flex-wrap items-center gap-gutter-sm">
             {['LinkedIn', 'Instagram', 'YouTube'].map((network) => (
               <a
                 key={network}
